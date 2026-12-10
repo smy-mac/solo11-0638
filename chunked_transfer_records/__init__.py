@@ -476,3 +476,6 @@ class Encoder(Session):
         self._emit(self.digest.digest(), hashed=False)
         self.digest = None
         self.records += 1
+
+
+from .archive import MAX_REQUEST, Archive  # noqa: E402
